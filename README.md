@@ -25,6 +25,8 @@ The main Exa alternatives for giving an AI agent web search are Tavily, TinySear
 | [You.com](https://you.com/docs/api-reference/search/v1-search) | `freshness`: day, week, month, year, or a range | `include_domains`, `exclude_domains` | `country`, `language` |
 | [Brave Search API](https://api-dashboard.search.brave.com/app/documentation/web-search/query) | `freshness`: pd, pw, pm, py, or a range | `site:` in the query | `country`, `search_lang` |
 
+The model can also say *why* it is searching: TinySearch takes an optional `purpose` (the task behind the query, used to rank results; [docs](https://docs.tinyfish.ai/tinysearch/how-to/improve-with-purpose.md)), and Parallel's Search API takes an optional `objective` (the goal driving the search; [docs](https://docs.parallel.ai/api-reference/search/search.md)). This helps when the agent's query is a few terse keywords.
+
 ## How an agent connects (MCP)
 
 | API | MCP server |
