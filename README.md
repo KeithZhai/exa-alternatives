@@ -10,7 +10,7 @@ The main Exa alternatives for giving an AI agent web search are Tavily, TinySear
 |---|---|---|---|---|---|
 | Search with page text in the same call ([`contents`](https://exa.ai/docs/reference/search)) | [`include_raw_content`](https://docs.tavily.com/documentation/api-reference/endpoint/search) | Snippet per result; full text from a separate TinyFetch call | [Markdown excerpts per result](https://docs.parallel.ai/api-reference/search/search.md) | [`scrapeOptions`](https://docs.firecrawl.dev/features/search) | [`extraction_mode` highlights or full_page](https://you.com/docs/api-reference/search/v1-search) |
 | Read given URLs ([Contents API](https://exa.ai/docs/contents/quickstart.md)) | [Extract](https://docs.tavily.com/documentation/api-reference/endpoint/extract): 1 to 20 URLs, Markdown or text | [TinyFetch](https://docs.tinyfish.ai/tinyfetch/index.md): up to 10 URLs, Markdown, HTML or JSON | Extract API (excerpts or full content) | [Scrape](https://docs.firecrawl.dev/features/scrape) and batch scrape | Not covered on the linked page |
-| Deep research ([`type` deep](https://exa.ai/docs/reference/search)) | Research section listed in the API reference | Not covered on the linked page | Task API (deep research style queries) | Not covered on the linked page | Not covered on the linked page |
+| Deep research ([`type` deep](https://exa.ai/docs/reference/search)) | Research section listed in the API reference | [TinyResearch](https://docs.tinyfish.ai/tinyresearch/index.md): a cited report from a natural-language query | Task API (deep research style queries) | Not covered on the linked page | Not covered on the linked page |
 | Result categories ([`category`](https://exa.ai/docs/reference/search): company, news, people and more) | `topic`: general, news, finance | `domain_type`: web, news, research_paper | Not covered on the linked page | `sources`: web, news, images, papers | Web and news |
 
 ## Filters the model can set
@@ -60,7 +60,7 @@ The TinySearch sample follows TinyFish's [search-then-fetch guide](https://docs.
 - You like Exa's "text in the same call" shape: Tavily, Firecrawl or You.com.
 - Your agent skims results and reads only a few pages, or needs news and research-paper modes: TinySearch with TinyFetch, or Parallel with Extract.
 - You need an independent index with country and language filters: Brave.
-- You rely on Exa's deep research mode: compare Tavily's Research API and Parallel's Task API.
+- You rely on Exa's deep research mode: compare Tavily's Research API, Parallel's Task API and TinyResearch.
 
 Run 20 of your real queries through Exa and two candidates before you switch; rankings differ by topic.
 
