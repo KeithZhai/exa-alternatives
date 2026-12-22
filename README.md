@@ -2,7 +2,7 @@
 
 The main Exa alternatives for giving an AI agent web search are Tavily, TinySearch (TinyFish), Parallel, Firecrawl, You.com and Brave Search API. Exa's search returns ranked results and can attach page text, highlights or a summary in the same call; it also has a separate Contents API and a deep research mode. The alternatives differ mostly in three things: whether page text comes back with the search or from a second call, which filters the model can set, and how the agent connects (SDK, REST or MCP).
 
-> Disclosure: written by Keith Zhai, who works at TinyFish, maker of TinySearch (one of the APIs below). Every cell paraphrases the provider's own docs (linked), read Dec 17 to 21, 2026. Prices and usage limits are left out on purpose because they change often; check each provider's pricing page. Vendors are welcome to open an issue or PR to correct their row.
+> Disclosure: written by Keith Zhai, who works at TinyFish, maker of TinySearch, a web search API built for agents (one of the APIs below). Every cell paraphrases the provider's own docs (linked), read Dec 17 to 21, 2026. Prices and usage limits are left out on purpose because they change often; check each provider's pricing page. Vendors are welcome to open an issue or PR to correct their row.
 
 ## What Exa does, and the equivalent elsewhere
 
