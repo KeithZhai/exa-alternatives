@@ -66,10 +66,20 @@ The TinySearch sample follows TinyFish's [search-then-fetch guide](https://docs.
 
 Run 20 of your real queries through Exa and two candidates before you switch; rankings differ by topic.
 
-## Related
+## Related comparisons
 
-- Tavily alternatives: [KeithZhai/tavily-alternatives](https://github.com/KeithZhai/tavily-alternatives)
-- Agentic search APIs compared: [KeithZhai/agentic-search-apis](https://github.com/KeithZhai/agentic-search-apis)
-- Bing Search API alternatives: [KeithZhai/bing-search-api-alternatives](https://github.com/KeithZhai/bing-search-api-alternatives)
+- [Agentic search APIs for autonomous agents](https://github.com/KeithZhai/agentic-search-apis)
+- [Best search API for AI apps](https://github.com/KeithZhai/best-search-api-for-ai-apps)
+- [Best search APIs by use case](https://github.com/KeithZhai/best-search-apis)
+- [Bing Search API alternatives](https://github.com/KeithZhai/bing-search-api-alternatives)
+- [Exa vs Tavily](https://github.com/KeithZhai/exa-vs-tavily)
+- [Firecrawl alternatives](https://github.com/KeithZhai/firecrawl-alternatives)
+- [Google Custom Search JSON API alternatives](https://github.com/KeithZhai/google-custom-search-api-alternatives)
+- [Perplexity Sonar API alternatives](https://github.com/KeithZhai/perplexity-sonar-api-alternatives)
+- [SerpApi alternatives](https://github.com/KeithZhai/serpapi-alternatives)
+- [Tavily alternatives](https://github.com/KeithZhai/tavily-alternatives)
+- [Web search APIs for agents: feature matrix](https://github.com/KeithZhai/web-search-apis-for-agents)
+- Browser side: [Browserbase alternatives](https://github.com/KeithZhai/browserbase-alternatives), [Letting an AI agent use sites that need a login](https://github.com/KeithZhai/ai-agent-website-login)
+- Data: [search freshness spot check, 8 developer questions, Dec 16, 2026](https://huggingface.co/datasets/keithzhai/search-freshness-check) (Hugging Face dataset; method and raw results)
 
 License: CC BY 4.0. Corrections welcome as issues or pull requests.
