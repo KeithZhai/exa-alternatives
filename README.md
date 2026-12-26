@@ -18,7 +18,7 @@ The main Exa alternatives for giving an AI agent web search are Tavily, TinySear
 | API | Date filters | Domain filters | Location |
 |---|---|---|---|
 | [Exa](https://exa.ai/docs/reference/search) | `startPublishedDate`, `endPublishedDate` | `includeDomains`, `excludeDomains` | `userLocation` |
-| [Tavily](https://docs.tavily.com/documentation/api-reference/endpoint/search) | `time_range`, or `start_date` / `end_date` | `include_domains`, `exclude_domains` | `country` (with topic general) |
+| [Tavily](https://docs.tavily.com/documentation/api-reference/endpoint/search) | `time_range`, or `start_date` / `end_date` | `include_domains`, `exclude_domains` | `country`: a lowercase country name such as `germany` (with topic general) |
 | [TinySearch (TinyFish)](https://docs.tinyfish.ai/tinysearch/api/search) | `recency_minutes`, or `after_date` / `before_date` | `include_domains`, `exclude_domains` | `location`, `language` |
 | [Parallel](https://docs.parallel.ai/api-reference/search/search.md) | `after_date` (in `source_policy`) | `include_domains`, `exclude_domains` (in `source_policy`) | Not covered on the linked page |
 | [Firecrawl](https://docs.firecrawl.dev/features/search) | `tbs` or date | `includeDomains`, `excludeDomains` | `location` |
